@@ -1,6 +1,6 @@
 # HTTPS Security Checker
 
-![Python](https://img.shields.io/badge/Python-3.11%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555)
+![Python](https://img.shields.io/badge/Python-3.15%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555)
 
 An interactive Python console utility for reviewing website HTTPS and network posture. Developed by [wqzx0](https://github.com/wqzx0).
 
@@ -13,7 +13,9 @@ An interactive Python console utility for reviewing website HTTPS and network po
 
 ## Quick start
 
-Requires Python 3.11+, internet access for remote checks and the listed dependencies.
+Recommended interpreter: Python 3.15.3 (`.python-version`).
+
+Requires Python 3.15+, internet access for remote checks and the listed dependencies.
 
 ```bash
 git clone https://github.com/wqzx0/https-security-checker.git
