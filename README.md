@@ -1,48 +1,38 @@
 # HTTPS Security Checker
 
-## Overview
+![Python](https://img.shields.io/badge/Python-3.11%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555)
 
-HTTPS Security Checker is an interactive Python console application for reviewing website HTTPS, TLS, certificate, header, DNS, and network posture.
+An interactive Python console utility for reviewing website HTTPS and network posture. Developed by [wqzx0](https://github.com/wqzx0).
 
 ## Features
 
 - TLS protocol and certificate inspection
-- HTTP security-header analysis
-- DNS and WHOIS information collection
-- Redirect, connectivity, and endpoint checks
+- HTTP security-header and redirect analysis
+- DNS, WHOIS and connectivity checks
 - Structured console summaries
 
-## Requirements
+## Quick start
 
-Python 3.11+, internet access for remote checks, and the packages in `requirements.txt`.
-
-## Installation
+Requires Python 3.11+, internet access for remote checks and the listed dependencies.
 
 ```bash
+git clone https://github.com/wqzx0/https-security-checker.git
+cd https-security-checker
 python -m venv .venv
+# Activate .venv, then:
 python -m pip install -r requirements.txt
 ```
 
-## Configuration
-
-Set `HTTPS_CHECKER_SKIP_AUTO_INSTALL=1` to prevent automatic dependency installation when modules are missing.
-
-## Running
+## Usage
 
 ```bash
 python main.py
 ```
 
-Enter the target through the interactive console.
+Enter an authorized target in the console. Set `HTTPS_CHECKER_SKIP_AUTO_INSTALL=1` to disable automatic dependency installation when modules are missing.
 
-## Security
+## Limitations and responsible use
 
-Treat collected certificate, DNS, and network data as potentially sensitive. Use the checker only for defensive review and authorized assessment.
+For educational and authorized defensive use only. This is a focused utility, not a replacement for a comprehensive security review. Results depend on the network path, CDN behavior, DNS caching and endpoint state.
 
-## Limitations
-
-Results reflect the network path and server state at scan time. CDN behavior, rate limits, DNS caching, and blocked probes can affect findings.
-
-## Disclaimer
-
-Use only against systems you own or have permission to assess.
+[MIT License](LICENSE)
